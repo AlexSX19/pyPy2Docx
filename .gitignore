@@ -1,0 +1,44 @@
+# --- Виртуальные окружения и зависимости ---
+venv/
+.venv/
+env/
+*.env
+.DS_Store
+Thumbs.db
+
+# --- Байт-код и кэш Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Сборка и дистрибуция ---
+build/
+dist/
+*.egg-info/
+wheels/
+
+# --- IDE и редакторы ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Логи и временные файлы ---
+*.log
+logs/
+tmp/
+temp/
+
+# --- БД и локальные артефакты (если есть) ---
+*.sqlite3
+db.sqlite3
+*.db
+
+# --- Git-игнорирование для личных локальных правил (не коммить!) ---
+# Если хочешь игнорировать что-то только у себя — используй .git/info/exclude
+
+config.ini
+project_report.docx
